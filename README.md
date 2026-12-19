@@ -4,10 +4,13 @@ A searchable reference data model for ServiceNow CMDB CI classes on CSDM 5.0, or
 
 **Site:** https://kmrreddy111.github.io/ci-class-atlas/
 
+**Attack-surface explorer:** [14 IT domains × CMDB Health](https://kmrreddy111.github.io/ci-class-atlas/attack-surface/) — interactive domain-to-CI mapping across compliance, correctness and completeness. Includes survey posture scores and instance-validation notes.
+
 ## What is here
 
 | Path | Contents |
 |---|---|
+| `attack-surface/index.html` | Interactive attack-surface explorer (14 domains, 292 unique mapped CI classes). |
 | `index.html`, `atlas-data-v2.js` | The static site. Search by description or table name; each class opens as a three C board or as the classic workbook row. |
 | `workbook/CMDB_Class_Data_Model_CSDM5.xlsx` | The same model as an Excel workbook: 322 classes, relationship matrix, reference patterns, attribute dictionary, open items. |
 | `source/model.py`, `source/build.py` | The model as data and the script that generates the workbook and the site data file. |
